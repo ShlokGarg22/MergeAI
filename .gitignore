@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Editor temp files
+*.swp
+*.swo
+*~
+\#*\#
+
+# Operating Systems
+.DS_Store
+.AppleDouble
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+.directory
+.Trash-*
+.fuse_hidden*
+
+# Logs & Backups
+*.log
+*.bak
+*.backup
+*.orig
+
+# Claude Code
+.claude/
